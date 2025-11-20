@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.semaforo.HelloController"
+      alignment="CENTER" spacing="20" prefWidth="300" prefHeight="450">
+
+    <children>
+
+        <Circle fx:id="luzVermelha" radius="40" fill="GRAY"/>
+        <Circle fx:id="luzAmarela" radius="40" fill="GRAY"/>
+        <Circle fx:id="luzVerde" radius="40" fill="GRAY"/>
+
+        <Button fx:id="btnIniciar" text="Iniciar" onAction="#iniciar" />
+        <Button fx:id="btnParar" text="Parar" onAction="#parar" />
+
+    </children>
+
+</VBox>
